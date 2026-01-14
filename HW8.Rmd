@@ -16,7 +16,7 @@ knitr::opts_chunk$set(echo = TRUE, eval = TRUE,
 
 **You will submit this homework assignment as a pdf file on Gradescope.**
 
-*For all questions, include the R commands/functions that you used to find your answer (show R chunk). Answers without supporting code will not receive credit. Write full sentences to describe your findings.*
+*For all questions, include the R commands/functions that you used to find your answer (show the R chunk). Answers without supporting code will not receive credit. Write full sentences to describe your findings.*
 
 We will use the following packages. If you get an error loading one of these packages you may need to install it with `install.packages()`.
 
