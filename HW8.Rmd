@@ -30,7 +30,7 @@ library(tidymodels)
 
 ------------------------------------------------------------------------
 
-We will revisit the Pokemon dataset for this homework.
+We will use the Pokemon dataset for this homework.
 
 ## Question 1: (2 pts) 
 
